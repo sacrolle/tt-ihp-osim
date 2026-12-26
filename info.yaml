@@ -25,7 +25,7 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: ""
+  ui[0]: "TEST:input"
   ui[1]: ""
   ui[2]: ""
   ui[3]: ""
@@ -35,7 +35,7 @@ pinout:
   ui[7]: ""
 
   # Outputs
-  uo[0]: ""
+  uo[0]: "TEST_output"
   uo[1]: ""
   uo[2]: ""
   uo[3]: ""
@@ -56,7 +56,7 @@ pinout:
 
   # Analog pins - make sure to also set "analog_pins" above, else the pins won't be connected.
   # Leave these empty if analog_pins is 0.
-  ua[0]: ""
+  ua[0]: "TEST_analog"
   ua[1]: ""
   ua[2]: ""
   ua[3]: ""
